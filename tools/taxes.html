@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبات الضرائب | محاسب قانوني أحمد مهدي</title>
+<meta name="description" content="حاسبات مجانية: ضريبة القيمة المضافة إضافة واستخراجًا، وضريبة التصرفات العقارية 2.5%، وضريبة دخل الشركات 22.5%، ودمغة التسهيلات البنكية.">
+<link rel="canonical" href="https://accahmedmahdy-site.github.io/tools/taxes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tools.css">
+<link rel="stylesheet" href="../assets/chrome.css?v=1">
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:20px}
+.calc{background:var(--paper);border:1px solid var(--ln);border-radius:var(--radius);padding:24px 22px;position:relative}
+.calc:before{content:"";position:absolute;inset-inline:0;top:0;height:2px;background:var(--gold)}
+.calc h3{font-size:22px;margin-bottom:4px}
+.calc p.d{color:var(--mu);font-size:14px;margin-bottom:14px}
+.calc label{display:block;font-size:13.5px;font-weight:600;color:var(--ink);margin:10px 0 5px}
+.calc input,.calc select{width:100%;font-family:var(--sans);font-size:15px;padding:10px 12px;border:1px solid var(--ln);border-radius:var(--radius);background:#fff;color:var(--tx)}
+.out{margin-top:14px;border-top:1px solid var(--ln);padding-top:12px}
+.out div{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;padding:4px 0;font-variant-numeric:tabular-nums}
+.out div b{color:var(--ink);font-weight:700}
+.out div.main{font-size:17px;border-bottom:1px solid var(--ln);padding-bottom:8px;margin-bottom:4px}
+.out div.main b{font-family:var(--serif);font-size:24px}
+@media print{.acts,.bar,footer{display:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap"><div class="tb-g"><span class="tb-hide-s">مكتب الإسماعيلية · خدمة عن بُعد داخل مصر ودولياً</span><span class="tb-hide">السبت إلى الخميس، 9 ص إلى 5 م</span></div><div class="tb-g"><a href="tel:+201015023275" dir="ltr">01015023275</a><a href="https://wa.me/201015023275">واتساب</a><span class="tb-lang"><a class="on" href="../">العربية</a><a href="../en/">English</a></span></div></div></div>
+<nav id="nv" class="site-header"><div class="wrap hdr-in"><a class="brand" href="../"><img class="brand-logo" src="../logo.png" alt="" width="25" height="54"><span class="brand-tx"><strong>محاسب قانوني أحمد مهدي</strong><span>حلول محاسبية متكاملة</span></span></a><div class="nl"><a href="../">الرئيسية</a><a href="../#sv">الخدمات</a><a href="./">الأدوات الذكية</a><a href="library.html">المكتبة</a><a href="../books/">الكتب</a><a href="../courses/">الكورسات</a><a href="../#ct">تواصل</a></div><div class="nr"><a class="find" href="library.html" aria-label="بحث في المكتبة"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="m229.66 218.34l-50.07-50.06a88.11 88.11 0 1 0-11.31 11.31l50.06 50.07a8 8 0 0 0 11.32-11.32M40 112a72 72 0 1 1 72 72a72.08 72.08 0 0 1-72-72"/></svg><span>ابحث في المكتبة</span></a><button class="lang" id="lang" type="button">EN</button><a class="bt bo" href="https://wa.me/201015023275">استشارة مجانية</a></div><button class="mnu" id="mnu" type="button" aria-label="فتح قائمة التنقل" aria-controls="mnup" aria-expanded="false"><i></i></button></div></nav>
+<div class="mnup" id="mnup"><button class="x" type="button" aria-label="إغلاق">&times;</button><a href="../">الرئيسية</a><a href="../#sv">الخدمات</a><a href="./">الأدوات الذكية</a><a href="library.html">المكتبة</a><a href="../books/">الكتب</a><a href="../courses/">الكورسات</a><a href="../#ct">تواصل</a><a class="cta" href="https://wa.me/201015023275">استشارة مجانية</a></div>
+
+<main>
+  <section class="hero">
+    <span class="eb" data-t="eb">أدوات مجانية · تعمل داخل متصفحك</span>
+    <h1 data-t="h1">حاسبات الضرائب</h1>
+    <div class="rule"></div>
+    <p data-t="lead">أربع حاسبات سريعة: القيمة المضافة، والتصرفات العقارية، وضريبة دخل الشركات، والدمغة على التسهيلات البنكية.</p>
+  </section>
+
+  <section class="block">
+    <div class="cards">
+      <div class="calc">
+        <h3 data-t="t1">ضريبة القيمة المضافة</h3>
+        <p class="d" data-t="d1">إضافة الضريبة إلى السعر أو استخراجها منه، بسعر 14% أو 5% أو صفر.</p>
+        <label data-t="lAmount">المبلغ</label>
+        <input type="number" id="v-amt" inputmode="decimal" min="0" step="100" value="10000">
+        <label data-t="lRate">السعر</label>
+        <select id="v-rate"><option value="0.14">14%</option><option value="0.05">5%</option><option value="0">0%</option></select>
+        <label data-t="lMode">الطريقة</label>
+        <select id="v-mode"><option value="add" data-t="mAdd">إضافة الضريبة إلى المبلغ</option><option value="ex" data-t="mEx">استخراج الضريبة من المبلغ</option></select>
+        <div class="out" id="v-out"></div>
+      </div>
+
+      <div class="calc">
+        <h3 data-t="t2">ضريبة التصرفات العقارية</h3>
+        <p class="d" data-t="d2">2.5% على إجمالي قيمة التصرف في العقار المبني أو الأرض المعدة للبناء، دون خصم.</p>
+        <label data-t="lValue">قيمة التصرف</label>
+        <input type="number" id="r-amt" inputmode="decimal" min="0" step="1000" value="2000000">
+        <div class="out" id="r-out"></div>
+      </div>
+
+      <div class="calc">
+        <h3 data-t="t3">ضريبة دخل الشركات</h3>
+        <p class="d" data-t="d3">22.5% على صافي الربح السنوي، مع بيان الربح بعد الضريبة.</p>
+        <label data-t="lProfit">صافي الربح السنوي</label>
+        <input type="number" id="c-amt" inputmode="decimal" min="0" step="1000" value="1000000">
+        <div class="out" id="c-out"></div>
+      </div>
+
+      <div class="calc">
+        <h3 data-t="t4">دمغة التسهيلات البنكية</h3>
+        <p class="d" data-t="d4">0.4% سنويًا (0.1% كل ربع سنة) على رصيد التسهيلات والقروض، مناصفة بين البنك والعميل.</p>
+        <label data-t="lBalance">رصيد التسهيلات</label>
+        <input type="number" id="s-amt" inputmode="decimal" min="0" step="1000" value="1000000">
+        <div class="out" id="s-out"></div>
+      </div>
+    </div>
+
+    <div class="acts" style="margin-top:24px">
+      <button class="btn ghost" id="pr" type="button" data-t="bPrint">طباعة</button>
+      <a class="btn wa" id="wa" href="https://wa.me/201015023275" target="_blank" rel="noopener" data-t="bWa">راجع نتيجتك مع المكتب</a>
+    </div>
+
+    <div class="note" style="margin-top:18px"><b data-t="noteB">قبل أن تعتمد على النتيجة:</b> <span data-t="noteT">الأسعار المذكورة هي الأسعار العامة في ديسمبر 2026، وقد توجد إعفاءات أو حالات خاصة بنشاطك. راجع المكتب قبل السداد أو التقديم.</span></div>
+  </section>
+
+  <section class="block notes">
+    <h2 data-t="srcH">المصادر</h2>
+    <ul>
+      <li data-t="s1">القيمة المضافة: السعر العام 14%، و5% لبعض الآلات والمعدات، وصفر للصادرات (قانون 67 لسنة 2016 وتعديلاته).</li>
+      <li data-t="s2">التصرفات العقارية: 2.5% على إجمالي قيمة التصرف دون خصم.</li>
+      <li data-t="s3">ضريبة دخل الشركات: 22.5% على صافي الربح السنوي.</li>
+      <li data-t="s4">الدمغة النسبية على التسهيلات: 0.4% سنويًا تُسدد ربع سنويًا بنسبة 0.1%.</li>
+      <li data-t="s5">آخر مراجعة: ديسمبر 2026.</li>
+    </ul>
+    <h2 style="margin-top:26px" data-t="privH">الخصوصية</h2>
+    <p data-t="privT">لا يجمع هذا الموقع بيانات ولا يرسلها إلى أي خادم. كل ما تكتبه يبقى داخل متصفحك.</p>
+  </section>
+</main>
+
+<footer>
+  <span data-t="footL">© 2026 محاسب قانوني أحمد مهدي · الإسماعيلية، مصر</span>
+  <span><a href="../" data-t="footHome">الموقع</a> · <a href="https://wa.me/201015023275">01015023275</a></span>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var T = {
+    ar:{
+      brand:"محاسب قانوني أحمد مهدي", navHome:"الرئيسية", navServices:"الخدمات", navTools:"الأدوات", navWa:"واتساب",
+      eb:"أدوات مجانية · تعمل داخل متصفحك", h1:"حاسبات الضرائب",
+      lead:"أربع حاسبات سريعة: القيمة المضافة، والتصرفات العقارية، وضريبة دخل الشركات، والدمغة على التسهيلات البنكية.",
+      t1:"ضريبة القيمة المضافة", d1:"إضافة الضريبة إلى السعر أو استخراجها منه، بسعر 14% أو 5% أو صفر.",
+      lAmount:"المبلغ", lRate:"السعر", lMode:"الطريقة", mAdd:"إضافة الضريبة إلى المبلغ", mEx:"استخراج الضريبة من المبلغ",
+      t2:"ضريبة التصرفات العقارية", d2:"2.5% على إجمالي قيمة التصرف في العقار المبني أو الأرض المعدة للبناء، دون خصم.",
+      lValue:"قيمة التصرف",
+      t3:"ضريبة دخل الشركات", d3:"22.5% على صافي الربح السنوي، مع بيان الربح بعد الضريبة.", lProfit:"صافي الربح السنوي",
+      t4:"دمغة التسهيلات البنكية", d4:"0.4% سنويًا (0.1% كل ربع سنة) على رصيد التسهيلات والقروض، مناصفة بين البنك والعميل.", lBalance:"رصيد التسهيلات",
+      bPrint:"طباعة", bWa:"راجع نتيجتك مع المكتب",
+      noteB:"قبل أن تعتمد على النتيجة:", noteT:"الأسعار المذكورة هي الأسعار العامة في ديسمبر 2026، وقد توجد إعفاءات أو حالات خاصة بنشاطك. راجع المكتب قبل السداد أو التقديم.",
+      srcH:"المصادر",
+      s1:"القيمة المضافة: السعر العام 14%، و5% لبعض الآلات والمعدات، وصفر للصادرات (قانون 67 لسنة 2016 وتعديلاته).",
+      s2:"التصرفات العقارية: 2.5% على إجمالي قيمة التصرف دون خصم.",
+      s3:"ضريبة دخل الشركات: 22.5% على صافي الربح السنوي.",
+      s4:"الدمغة النسبية على التسهيلات: 0.4% سنويًا تُسدد ربع سنويًا بنسبة 0.1%.",
+      s5:"آخر مراجعة: ديسمبر 2026.",
+      privH:"الخصوصية", privT:"لا يجمع هذا الموقع بيانات ولا يرسلها إلى أي خادم. كل ما تكتبه يبقى داخل متصفحك.",
+      footL:"© 2026 محاسب قانوني أحمد مهدي · الإسماعيلية، مصر", footHome:"الموقع",
+      tax:"الضريبة", total:"الإجمالي", before:"قبل الضريبة", egp:"جنيه", netProfit:"بعد الضريبة", quarter:"الربع", year:"السنة", half:"نصيب العميل",
+      waIntro:"أهلاً أستاذ أحمد، حسبت على حاسبات الضرائب:", waAsk:"عايز أراجع معاكم الأرقام."
+    },
+    en:{
+      brand:"Ahmed Mahdy, Certified Accountant", navHome:"Home", navServices:"Services", navTools:"Tools", navWa:"WhatsApp",
+      eb:"Free tools · run in your browser", h1:"Tax calculators",
+      lead:"Four quick calculators: VAT, real estate transfers, corporate income tax and stamp duty on bank facilities.",
+      t1:"Value added tax", d1:"Add the tax to a price or extract it, at 14%, 5% or zero.",
+      lAmount:"Amount", lRate:"Rate", lMode:"Method", mAdd:"Add the tax to the amount", mEx:"Extract the tax from the amount",
+      t2:"Real estate transfer tax", d2:"2.5% of the total disposal value of built property or land intended for construction, with no deduction.",
+      lValue:"Disposal value",
+      t3:"Corporate income tax", d3:"22.5% of annual net profit, with the profit after tax.", lProfit:"Annual net profit",
+      t4:"Stamp duty on bank facilities", d4:"0.4% a year (0.1% a quarter) on the balance of facilities and loans, shared equally by bank and client.", lBalance:"Facility balance",
+      bPrint:"Print", bWa:"Review this with the office",
+      noteB:"Before you rely on the result:", noteT:"These are the general rates as of December 2026, and exemptions or special cases may apply to your activity. Check with the office before paying or filing.",
+      srcH:"Sources",
+      s1:"VAT: the general rate is 14%, 5% for some machinery and equipment, and zero for exports (Law 67 of 2016 and its amendments).",
+      s2:"Real estate transfers: 2.5% of the total disposal value, with no deduction.",
+      s3:"Corporate income tax: 22.5% of annual net profit.",
+      s4:"Proportional stamp duty on facilities: 0.4% a year, paid quarterly at 0.1%.",
+      s5:"Last reviewed: December 2026.",
+      privH:"Privacy", privT:"This site collects nothing and sends nothing to a server. Everything you enter stays in your browser.",
+      footL:"© 2026 Ahmed Mahdy, Certified Accountant · Ismailia, Egypt", footHome:"Website",
+      tax:"Tax", total:"Total", before:"Before tax", egp:"EGP", netProfit:"After tax", quarter:"Quarter", year:"Year", half:"Client share",
+      waIntro:"Hello Mr Ahmed, I used your tax calculators:", waAsk:"I would like to review the figures with you."
+    }
+  };
+  var lang = (new URLSearchParams(location.search).get("lang") || localStorage.getItem("toollang") || "ar") === "en" ? "en" : "ar";
+  function t(k){ return (T[lang][k] !== undefined ? T[lang][k] : k); }
+  var $ = function(s){ return document.querySelector(s); };
+  function money(v){ return (Math.round(v * 100) / 100).toLocaleString("en-US", { maximumFractionDigits: 0 }); }
+  function num(el){ var v = parseFloat(String(el.value).replace(/[^\d.]/g, "")); return isFinite(v) && v > 0 ? v : 0; }
+  function row(label, val, main){ return '<div' + (main ? ' class="main"' : "") + "><span>" + label + "</span><b>" + money(val) + " " + t("egp") + "</b></div>"; }
+
+  function render(){
+    /* القيمة المضافة */
+    var a = num($("#v-amt")), rate = parseFloat($("#v-rate").value), mode = $("#v-mode").value;
+    var tax, net, total;
+    if (mode === "add"){ net = a; tax = a * rate; total = net + tax; }
+    else { total = a; net = a / (1 + rate); tax = total - net; }
+    $("#v-out").innerHTML = row(t("tax"), tax, true) + row(t("before"), net) + row(t("total"), total);
+
+    /* التصرفات العقارية */
+    var v = num($("#r-amt"));
+    $("#r-out").innerHTML = row(t("tax"), v * 0.025, true) + row(t("total"), v + v * 0.025);
+
+    /* دخل الشركات */
+    var p = num($("#c-amt"));
+    $("#c-out").innerHTML = row(t("tax"), p * 0.225, true) + row(t("netProfit"), p - p * 0.225);
+
+    /* الدمغة */
+    var b = num($("#s-amt"));
+    $("#s-out").innerHTML = row(t("quarter"), b * 0.001, true) + row(t("year"), b * 0.004) + row(t("half"), b * 0.001 / 2);
+
+    var lines = [t("waIntro")];
+    lines.push((lang === "ar" ? "قيمة مضافة: " : "VAT: ") + money(a) + " → " + money(tax) + " (" + (rate * 100) + "%)");
+    if (v) lines.push((lang === "ar" ? "تصرفات عقارية: " : "Real estate: ") + money(v) + " → " + money(v * 0.025));
+    if (p) lines.push((lang === "ar" ? "ضريبة شركات: " : "Corporate tax: ") + money(p) + " → " + money(p * 0.225));
+    lines.push(t("waAsk"));
+    $("#wa").href = "https://wa.me/201015023275?text=" + encodeURIComponent(lines.join("\n"));
+  }
+
+  function applyLang(){
+    document.documentElement.lang = lang;
+    document.documentElement.dir = (lang === "ar" ? "rtl" : "ltr");
+    document.title = t("h1") + " | " + t("brand");
+    document.querySelectorAll("[data-t]").forEach(function(el){ el.textContent = t(el.dataset.t); });
+    $("#lang").textContent = (lang === "ar" ? "EN" : "عربي");
+    render();
+  }
+  $("#lang").addEventListener("click", function(){
+    lang = (lang === "ar" ? "en" : "ar");
+    localStorage.setItem("toollang", lang);
+    var u = new URL(location.href); u.searchParams.set("lang", lang); history.replaceState(null, "", u);
+    applyLang();
+  });
+  ["v-amt","v-rate","v-mode","r-amt","c-amt","s-amt"].forEach(function(id){ $("#" + id).addEventListener("input", render); $("#" + id).addEventListener("change", render); });
+  $("#pr").addEventListener("click", function(){ window.print(); });
+  applyLang();
+})();
+</script>
+<script>(function(){var b=document.getElementById("mnu"),p=document.getElementById("mnup");if(!b||!p)return;function set(o){p.classList.toggle("on",o);b.setAttribute("aria-expanded",o?"true":"false");document.body.classList.toggle("mnu-open",o)}b.addEventListener("click",function(){set(!p.classList.contains("on"))});var x=p.querySelector(".x");if(x)x.addEventListener("click",function(){set(false)});p.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){set(false)})})})();</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accahmedmahdy-site.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accahmedmahdy-site.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accahmedmahdy-site.github.io/"/>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/en/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://accahmedmahdy-site.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://accahmedmahdy-site.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://accahmedmahdy-site.github.io/"/>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/deadlines.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/salary.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/project.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/depreciation.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/taxes.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/library.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/invoice.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/zakat.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://accahmedmahdy-site.github.io/tools/audit-sim.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url><loc>https://accahmedmahdy-site.github.io/books/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://accahmedmahdy-site.github.io/courses/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://accahmedmahdy-site.github.io/en/books/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://accahmedmahdy-site.github.io/en/courses/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+</urlset>
