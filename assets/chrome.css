@@ -154,3 +154,5 @@ main > .ph > .wrap{max-width:1080px;margin-inline:auto;padding:0 5vw;width:auto}
  #nv.site-header .brand-tx{padding-inline-start:6px}
  #nv.site-header .bt.bo{padding:0 10px!important;font-size:12.5px!important}
 }
+/* منع أي تمرير أفقي من الهيرو العريض */
+html,body{overflow-x:hidden}
