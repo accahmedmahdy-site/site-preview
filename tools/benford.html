@@ -62,7 +62,7 @@ function money(n){if(!isFinite(n))n=0;return n.toLocaleString("en-US",{minimumFr
 function pct(n){if(!isFinite(n))n=0;return (Math.round(n*100)/100).toLocaleString("en-US",{maximumFractionDigits:2})+"%"}
 
 function render(){var vals=$("#data").value.split(/[\s,;]+/).map(function(x){return parseFloat(x.replace(/[^\d.\-]/g,""))}).filter(function(v){return isFinite(v)&&v!==0}).map(Math.abs);
-if(vals.length<20){$("#out").innerHTML='<p class="sub">محتاج ٢٠ رقمًا على الأقل. الصق المبالغ (أرقام فقط) من ملفك.</p>';return}
+if(vals.length<20){$("#out").innerHTML='<p class="sub">محتاج 20 رقمًا على الأقل. الصق المبالغ (أرقام فقط) من ملفك.</p>';return}
 var exp=[30.1,17.6,12.5,9.7,7.9,6.7,5.8,5.1,4.6],cnt=[0,0,0,0,0,0,0,0,0];
 vals.forEach(function(v){var s=String(v).replace(/^0\./,"").replace(/[^\d]/g,"");var d=parseInt(s.charAt(0),10);if(d>=1&&d<=9)cnt[d-1]++});
 var n=vals.length,h='<table class="zk"><thead><tr><th>الرقم</th><th class="n">المتوقع %</th><th class="n">الفعلي %</th><th class="n">الفرق</th></tr></thead><tbody>';

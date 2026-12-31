@@ -168,13 +168,13 @@ table.inv td.n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowr
   function toNum(v){
     if (v === null || v === undefined || v === "") return NaN;
     if (typeof v === "number") return v;
-    var s = String(v).replace(/[٠-٩]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }).replace(/٫/g, ".").replace(/[,\s٬]/g, "").replace(/[^\d.\-]/g, "");
+    var s = String(v).replace(/[0-9]/g, function(d){ return "0123456789".indexOf(d); }).replace(/٫/g, ".").replace(/[,\s٬]/g, "").replace(/[^\d.\-]/g, "");
     var n = parseFloat(s); return isFinite(n) ? n : NaN;
   }
   function toDate(v){
     if (v === null || v === undefined || v === "") return null;
     if (typeof v === "number" && v > 20000 && v < 80000){ var ms = (v - 25569) * 86400 * 1000; var d = new Date(ms); return isNaN(d) ? null : new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); }
-    var s = String(v).trim().replace(/[٠-٩]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩".indexOf(d); });
+    var s = String(v).trim().replace(/[0-9]/g, function(d){ return "0123456789".indexOf(d); });
     var m = s.match(/^(\d{1,4})[\/\-.](\d{1,2})[\/\-.](\d{1,4})$/);
     if (m){
       var a = +m[1], b = +m[2], c = +m[3];
