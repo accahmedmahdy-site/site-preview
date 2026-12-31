@@ -162,3 +162,8 @@ html,body{overflow-x:hidden}
  #nv.site-header .hdr-in{gap:14px}
  #nv.site-header .bt.bo{padding:0 15px;font-size:14px}
 }
+@media(max-width:1400px){
+ #nv.site-header .find{display:none!important}
+ #nv.site-header .nl a{padding:7px 8px;font-size:14px}
+ #nv.site-header .brand-tx strong{font-size:16px}
+}
